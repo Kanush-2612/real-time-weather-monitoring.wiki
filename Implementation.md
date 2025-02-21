@@ -1,0 +1,2 @@
+The implementation phase involves coding and designing a project.phase is used to done coding designing of an project.
+writing code is specified in a language to ensure that the end user can be python.
